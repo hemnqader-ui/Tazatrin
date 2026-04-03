@@ -1,0 +1,1245 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/RUDAW.png" group-title="Kurdish",Rudaw
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1744.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/K24.png" group-title="Kurdish",K24
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1691.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NRT.png" group-title="Kurdish",NRT
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1719.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/AVA.ENTERTAINMENT.png" group-title="Kurdish",AVA Entertainment
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2133.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURDSAT.NEWS.png" group-title="Kurdish",Kurdsat News
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1703.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/CHANNEL8.png" group-title="Kurdish",Channel 8 Kurdish
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3864.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURDSAT.png" group-title="Kurdish",Kurdsat
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1702.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/GALI.KURDISTAN.png" group-title="Kurdish",Gali Kurdistan
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1684.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/ARABI/SAUDI.png" group-title="Kurdish",SAUDI Quran
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3131.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SAUDICH.FORSUNAH.png" group-title="Kurdish",Saudi Sunnah
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4365.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/AMOZHGARY.png" group-title="Kurdish",Amozhgary
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1635.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/BANGXWAZ.png" group-title="Kurdish",Bangawaz
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1653.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/PAYAM.png" group-title="Kurdish",K-Payam TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2313.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SPEDA.png" group-title="Kurdish",Speda
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3050.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/DERWAZE.png" group-title="Kurdish",Derwaza HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1670.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/RANIA.png" group-title="Kurdish",Ranya
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4369.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/PSHDAR.png" group-title="Kurdish",Pshdar tv
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3120.ts
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Kurdish",parwarda
+https://parwarda.unitedmixmedia.tv/Parwarda/tracks-v2a1/mono.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/JOJO.MAMA.png" group-title="Kurdish",Jojo Mama
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1689.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/AFARINKIDS.png" group-title="Kurdish",Afarin Kids TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1632.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/AFARINBAXCHA.png" group-title="Kurdish",Afarin Baxcha
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2314.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/AMOZHGARY.png" group-title="Kurdish",A.Amozhgary
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2311.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ZED.png" group-title="Kurdish",Zed
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1768.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURDISTAN.SPORT.png" group-title="Kurdish",Kurdistan Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1699.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NRT.SPORT.png" group-title="Kurdish",NRT Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1720.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ZAKHO.SPORT.png" group-title="Kurdish",Zaxo Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1767.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/QALAT.png" group-title="Kurdish",Qalat HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1735.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURDISTAN.png" group-title="Kurdish",Kurdistan TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1700.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KOMAL.png" group-title="Kurdish",Komal HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1696.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SRUSHT.png" group-title="Kurdish",Srusht
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1758.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/MIHRAB.png" group-title="Kurdish",Mihrab TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1717.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/FARMODA.png" group-title="Kurdish",Farmoda
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1629.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/LD.ANIME.png" group-title="Kurdish",LD Anime
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1704.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/LD.NUJIN.png" group-title="Kurdish",LD Nujen
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1706.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/LD.SPORT.png" group-title="Kurdish",LD Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1707.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SPEDA.DRAMA.png" group-title="Kurdish",Speda Drama
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1757.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ESRA.png" group-title="Kurdish",ESRA TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1630.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ASMAN.png" group-title="Kurdish",Asman
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1640.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/AVASPORT.png" group-title="Kurdish",Ava Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3888.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ARO.DRAMA.png" group-title="Kurdish",Aro Drama
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1636.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ARO.FAMILY.png" group-title="Kurdish",Aro Family
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1637.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ARO.KIDS.png" group-title="Kurdish",Aro Kids
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1638.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ARO.SPORT.png" group-title="Kurdish",Aro Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1639.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ASTERA.BABY.png" group-title="Kurdish",Astera Baby
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1642.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ASTERA.CULTUR.png" group-title="Kurdish",Astera Culture
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1643.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ASTERA.DOCUMENTARY.png" group-title="Kurdish",Astera Docu
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1644.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ASTERA.FAMILY.png" group-title="Kurdish",Astera Family
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1645.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ASTERA.MOVIES.png" group-title="Kurdish",Astera Movies
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1646.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ASTERA.SHOW.png" group-title="Kurdish",Astera Show
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1647.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ASTERA.SPORT.png" group-title="Kurdish",Astera Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1648.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ASO.SPORT.png" group-title="Kurdish",Aso Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1641.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/BABOLY.png" group-title="Kurdish",Baboly
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1651.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/BAHA.png" group-title="Kurdish",Baha Entertainment
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1652.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/39/The_logo_of_be_junior_TV_Channel.png" group-title="Kurdish",Bein Bejunior HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1655.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/BINAR.png" group-title="Kurdish",Binar
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1660.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/CIHAN.png" group-title="Kurdish",Cihan HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1662.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/DASINYA.png" group-title="Kurdish",Dasinya HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1665.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/DASINYA.KIDS.png" group-title="Kurdish",Dasinya Kids
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1666.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/DASINYA.MUSIC.png" group-title="Kurdish",Dasinya Music
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1667.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/DASINYA.SPORT.png" group-title="Kurdish",Dasinya Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1668.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/DERWAZE.png" group-title="Kurdish",Derwaza Music
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1671.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/DIMEN.png" group-title="Kurdish",Dimen
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1673.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/DUHOK.png" group-title="Kurdish",Duhok
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1674.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/DUHOK.SPORT.png" group-title="Kurdish",Duhok Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1676.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/LOCAL.FIRST.png" group-title="Kurdish",First
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1678.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/FOX.png" group-title="Kurdish",Fox HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1679.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/JAMAWAR.png" group-title="Kurdish",Jamawar TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1688.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/JUDI.png" group-title="Kurdish",Judi TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1690.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/LAWAN.png" group-title="Kurdish",Lawan
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1709.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/MINARA.png" group-title="Kurdish",Minara HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1718.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NEWLINE.png" group-title="Kurdish",Newline
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1721.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NEWLINE2.png" group-title="Kurdish",Newline 2
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1722.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NIGA.KIDS.png" group-title="Kurdish",Niga Kids
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1724.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NIGA.MOVIES.png" group-title="Kurdish",Niga Movies
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1725.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NISHTIMANYMN.png" group-title="Kurdish",Nishtmany Mn
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1726.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NOOR.png" group-title="Kurdish",Noor
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1727.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SEE.SPORT.png" group-title="Kurdish",See Sport 1
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1748.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SEE.SPORT.png" group-title="Kurdish",See Sport 2
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1749.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ONE.png" group-title="Kurdish",One TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1733.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/PARWARDAI.HAWLER.png" group-title="Kurdish",Parwardai Hawler
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1734.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/RASAN.png" group-title="Kurdish",Rasan
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1737.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/RENG.png" group-title="Kurdish",Reng
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1739.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/RENG.DOCUMENTARY.png" group-title="Kurdish",Reng Documentary
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1740.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ROZH.png" group-title="Kurdish",Rozh HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1741.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SIMA.png" group-title="Kurdish",Sima
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1752.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SIMA.DOCUMENTARY.png" group-title="Kurdish",Sima Documentary HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1753.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SIMA.SPORT.png" group-title="Kurdish",Sima Sport HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1755.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SILEMANI.png" group-title="Kurdish",Slemani HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1756.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/TASAWUF.png" group-title="Kurdish",Tasawf
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1760.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/UTV.png" group-title="Kurdish",UTV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1761.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/XABIR.png" group-title="Kurdish",Xabir
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1765.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ZHYAR.png" group-title="Kurdish",Zhyar
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1770.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ZNAR.png" group-title="Kurdish",Znar
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1771.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/MMN.DOCUMENTARY.png" group-title="Kurdish",MMN Documentary HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2137.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/MMN.KIDS.png" group-title="Kurdish",MMN Kids HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2139.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/MMN.SPORT.png" group-title="Kurdish",MMN SPORT 4K
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2140.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/MMN.DRAMA.png" group-title="Kurdish",MMN DRAMA
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2141.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/MMN.ACTION.png" group-title="Kurdish",MMN Action
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2142.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURDMAXSHOW.SORANI.png" group-title="Kurdish",KurdMax Show HD Sorani
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2387.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURDMAX.KURMANJI.png" group-title="Kurdish",KurdMax HD Kurmanji
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2388.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURDMAXSHOW.KURMANJI.png" group-title="Kurdish",Kurdmax Show HD Kurmanj
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2389.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NRT2.png" group-title="Kurdish",NRT2 Sorani HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2390.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NRT3.png" group-title="Kurdish",NRT 3 Kids HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2391.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NRT4.png" group-title="Kurdish",NRT 4 HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2392.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KIDS/SPACETOON.png" group-title="Kurdish",Kid- SpaceToon 
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2605.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/K24.DOC.png" group-title="Kurdish",K24 decomentary
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2796.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NIGA.FAMILY.png" group-title="Kurdish",Niga Family
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2971.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURDMAX.SORANI.png" group-title="Kurdish",KurdMax HD Sorani
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2974.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/WAAR.png" group-title="Kurdish",Waar
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3051.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/IRAQIA.KURD.png" group-title="Kurdish",Iraqia kurd
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3053.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/TRT.KURDI.png" group-title="Kurdish",TRT kurdi
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3054.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ZAGROS.png" group-title="Kurdish",Zagros TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3055.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SADA.png" group-title="Kurdish",Sada TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3104.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/A.TV.png" group-title="Kurdish",Atv kurd
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3116.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/SAHAR.png" group-title="Kurdish",Sahar TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3117.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/LD.AZHIN.png" group-title="Kurdish",LD AZHIN TV 
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3127.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/LD.LIFE.png" group-title="Kurdish",LD LIFE 
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3128.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KALAPUR.png" group-title="Kurdish",Kalapur
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3134.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ZOOM.png" group-title="Kurdish",ZOOM TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3977.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/QALAM.ALL.png" group-title="Kurdish",Qalam tv
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4343.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NEWLINE.BOLLYWOOD.png" group-title="Kurdish",Newline Bollywood
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4344.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NEWLINE.SPORT.png" group-title="Kurdish",Newline Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4345.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NEWLINE.MOVIES.png" group-title="Kurdish",Newline Movies
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4346.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/MMN.MOVIES.png" group-title="Kurdish",MMN Movies
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4347.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/BARIN.MOVIES.png" group-title="Kurdish",Barin Movies
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4348.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/ZED.PLUS.png" group-title="Kurdish",Zed Plus
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4349.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/LD.KURD.CINEMA.png" group-title="Kurdish",LD Cinema 
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4350.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KHAK.png" group-title="Kurdish",Khak
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4351.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/LD.SPORT.png" group-title="Kurdish",LD SPORT CHEAK
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4352.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURD.CINEMA.ACTION1.png" group-title="Kurdish",Kurdcinema Action 1
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4353.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURD.CINEMA.ACTION2.png" group-title="Kurdish",Kurdcinema Action 2
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4354.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURD.CINEMA.ACTION3.png" group-title="Kurdish",Kurdcinema Action 3
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4355.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NEW.MAX.BOXOFFICE.png" group-title="Kurdish",NewMax Box Office 
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4356.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/AZADITV.png" group-title="Kurdish",Azadi TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4364.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/BINAR.png" group-title="Kurdish",BNAR FAMILY
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4366.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/GASHA.FAMILY.png" group-title="Kurdish",BNAR MOVIES 
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4367.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/HALABJA.png" group-title="Kurdish",Halabja
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4368.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/NEWLINE.DRAMA.png" group-title="Kurdish",Newline Drama
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4372.ts
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Kurdish",CANAL+ SPORT
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4380.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.mygreenpod.com/wp-content/uploads/2019/04/Love-Nature-Logo.jpg" group-title="Kurdish",Love Nature
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4381.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://archive.org/download/ElevenSports1/eleven%20sports%201.png" group-title="Kurdish",Eleven Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4382.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KURDY/KURDMAX.PAPULA.png" group-title="Kurdish",Kurdmax Papula
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3132.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/ARABI/AL.Thmanyah.png" group-title="Kurdish",AL Thamania 3
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4391.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/TURKISH/ATV.jpg" group-title="Turkish",TR- ATV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3140.ts
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Turkish",tv8
+http://supaapp.xyz/live/462738737337/352672622626/366198.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/TURKISH/EUROSTAR.jpg" group-title="Turkish",TR- Star
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3142.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/TURKISH/EURO.jpg" group-title="Turkish",TR- Kanal D
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3143.ts
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Turkish",show
+http://supaapp.xyz/live/462738737337/352672622626/366193.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/TURKISH/TRT4K.jpg" group-title="Turkish",TRT 4K
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4362.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/TURKISH/BEINBOXOFFICE1.jpg" group-title="Turkish",Bein Box Office 1
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4357.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/TURKISH/BEINBOXOFFICE2.jpg" group-title="Turkish",Bein Box Office 2
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4358.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://vod-logo.net/photos/87c187c29f206c4aeecb749efaf2573c.png" group-title="Iran",IRIB TV 1
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4363.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://www.vod-logo.net/photos/8bb1d9605e543384d1b3d59f5fd9bd61.jpg" group-title="Iran",IRIB Varzesh HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3184.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cZusHVIr4uUJoPuqkV2MsgVAGzO.jpg" group-title="Kurdish-Subtitle",Canadian, Sniper (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4373.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9PXZIUsSDh4alB80jheWX4fhZmy.jpg" group-title="Kurdish-Subtitle",F1 (2025)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4386.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ombsmhYUqR4qqOLOxAyr5V8hbyv.jpg" group-title="Kurdish-Subtitle",Superman (2025)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4387.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z53D72EAOxGRqdr7KXXWp9dJiDe.jpg" group-title="Kurdish-Subtitle",Mission: Impossible - The Final Reckoning (2025)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4388.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/or06FN3Dka5tukK1e9sl16pB3iy.jpg" group-title="Kurdish-Subtitle",Avengers: Endgame
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2987.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bOFaAXmWWXC3Rbv4u4uM9ZSzRXP.jpg" group-title="Kurdish-Subtitle",F9
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2988.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v28T5F1IygM8vXWZIycfNEm3xcL.jpg" group-title="Kurdish-Subtitle",Fall
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2989.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qRyy2UmjC5ur9bDi3kpNNRCc5nc.jpg" group-title="Kurdish-Subtitle",Fast & Furious Presents: Hobbs & Shaw
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2990.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pgqgaUx1cJb5oZQQ5v0tNARCeBp.jpg" group-title="Kurdish-Subtitle",Godzilla vs. Kong
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2991.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fZPSd91yGE9fCcCe6OoQr6E3Bev.jpg" group-title="Kurdish-Subtitle",John Wick
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2992.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" group-title="Kurdish-Subtitle",Joker
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2993.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xaZjJeFNKVq8rpd4ElSFlONVLh6.jpg" group-title="Kurdish-Subtitle",Lionel Messi: Destiny
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2994.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hA2ple9q4qnwxp3hKVNhroipsir.jpg" group-title="Kurdish-Subtitle",Mad Max: Fury Road
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2995.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lAXONuqg41NwUMuzMiFvicDET9Y.jpg" group-title="Kurdish-Subtitle",Red Notice
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2996.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2uNW4WbgBXL25BAbXGLnLqX71Sw.jpg" group-title="Kurdish-Subtitle",Venom
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2997.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rjkmN1dniUHVYAtwuV3Tji7FsDO.jpg" group-title="Kurdish-Subtitle",Venom: Let There Be Carnage
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2998.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/M7SUK85sKjaStg4TKhlAVyGlz3.jpg" group-title="Kurdish-Subtitle",Wrath of Man
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2999.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg" group-title="Kurdish-Subtitle",Avatar: The Way of Water
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3177.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7QGdIJWWTkPhVjpQ0zA6z69khod.jpg" group-title="Kurdish-Subtitle",Boyka: Undisputed IV
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3178.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg" group-title="Kurdish-Subtitle",Extraction 2
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3179.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fiVW06jE7z9YnO4trhaMEdclSiC.jpg" group-title="Kurdish-Subtitle",Fast X 2023
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3180.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pfte7wdMobMF4CVHuOxyu6oqeeA.jpg" group-title="Kurdish-Subtitle",Fury 2014
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3181.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" group-title="Kurdish-Subtitle",Interstellar 2014
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3182.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qJ2tW6WMUDux911r6m7haRef0WH.jpg" group-title="Kurdish-Subtitle",The Dark Knight
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3183.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg" group-title="Kurdish-Subtitle",Avatar: The Way of Water
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3398.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kyeqWdyUXW608qlYkRqosgbbJyK.jpg" group-title="Kurdish-Subtitle",Avatar (2009)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3399.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/or06FN3Dka5tukK1e9sl16pB3iy.jpg" group-title="Kurdish-Subtitle",Avengers: Endgame (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3400.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5UsK3grJvtQrtzEgqNlDljJW96w.jpg" group-title="Kurdish-Subtitle",Batman v Superman: Dawn of Justice (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3401.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Gtg2DzBhmYamXBS1hKAhiwbBKS.jpg" group-title="Kurdish-Subtitle",Doctor Strange in the Multiverse of Madness (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3402.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d5NXSklXo0qyIYkgV94XAgMIckC.jpg" group-title="Kurdish-Subtitle",Dune (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3403.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xjw5trHV7Mwo61P0kCTy8paEkgO.jpg" group-title="Kurdish-Subtitle",Edge of Tomorrow (2014)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3404.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jKuDyqx7jrjiR9cDzB5pxzhJAdv.jpg" group-title="Kurdish-Subtitle",Finch (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3405.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ty8TGRuvJLPUmAR1H1nRIsgwvim.jpg" group-title="Kurdish-Subtitle",Gladiator (2000)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3406.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h651SE7s5z9hbKDiwn38Iubkz5w.jpg" group-title="Kurdish-Subtitle",Mechanic: Resurrection (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3407.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2vjephttoBH1ujOZcsqWlftLbhg.jpg" group-title="Kurdish-Subtitle",Mosul
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3408.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/liW0mjvTyLs7UCumaHhx3PpU4VT.jpg" group-title="Kurdish-Subtitle",The Lord of the Rings (1978)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3409.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/liW0mjvTyLs7UCumaHhx3PpU4VT.jpg" group-title="Kurdish-Subtitle",The Lord of the Rings (1978)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3410.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/liW0mjvTyLs7UCumaHhx3PpU4VT.jpg" group-title="Kurdish-Subtitle",The Lord of the Rings (1978)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3411.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5BHuvQ6p9kfc091Z8RiFNhCwL4b.jpg" group-title="Kurdish-Subtitle",The Martian (2015)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3412.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eyWICPcxOuTcDDDbTMOZawoOn8d.jpg" group-title="Kurdish-Subtitle",The Meg (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3413.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg" group-title="Kurdish-Subtitle",Thor (2011)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3414.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a07wLy4ONfpsjnBqMwhlWTJTcm.jpg" group-title="Kurdish-Subtitle",Troy (2004)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3415.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rJHC1RUORuUhtfNb4Npclx0xnOf.jpg" group-title="Kurdish-Subtitle",Uncharted (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3416.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3NIzyXkfylsjflRKSz8Fts3lXzm.jpg" group-title="Kurdish-Subtitle",The Town (2010)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3417.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ykUEbfpkf8d0w49pHh0AD2KrT52.jpg" group-title="Kurdish-Subtitle",Aladdin (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3418.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pFlaoHTZeyNkG83vxsAJiGzfSsa.jpg" group-title="Kurdish-Subtitle",Black Adam (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3419.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uxzzxijgPIY7slzFvMotPv8wjKA.jpg" group-title="Kurdish-Subtitle",Black Panther (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3420.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nygOUcBKPHFTbxsYRFZVePqgPK6.jpg" group-title="Kurdish-Subtitle",Extraction (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3421.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c54HpQmuwXjHq2C9wmoACjxoom3.jpg" group-title="Kurdish-Subtitle",Harry Potter and the Deathly Hallows: Part 2
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3422.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5X3VOy9lD44VclKsWTi8gHZGjhL.jpg" group-title="Kurdish-Subtitle",Hercules (2014)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3423.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" group-title="Kurdish-Subtitle",Joker (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3424.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6a2HY6UmD7XiDD3NokgaBAXEsD2.jpg" group-title="Kurdish-Subtitle",King Kong (2005)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3425.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uk55nBEFIQFveIiy9jvLGiVtk4h.jpg" group-title="Kurdish-Subtitle",Kingdom of Heaven
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3426.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ybrX94xQm8lXYpZAPRmwD9iIbWP.jpg" group-title="Kurdish-Subtitle",Mortal Kombat (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3427.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aKx1ARwG55zZ0GpRvU2WrGrCG9o.jpg" group-title="Kurdish-Subtitle",Mulan (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3428.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lkp1GFmWyf7k2WKvKIQuuGyichI.jpg" group-title="Kurdish-Subtitle",Prince of Persia: The Sands of Time
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3429.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t7EUMSlfUN3jUSZUJOLURAzJzZs.jpg" group-title="Kurdish-Subtitle",Shadow in the Cloud (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3430.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z6LVJXEmY8E6s57uf8cV3RlWvws.jpg" group-title="Kurdish-Subtitle",The Chronicles of Narnia: The Voyage of the Dawn Treader
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3431.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg" group-title="Kurdish-Subtitle",Guy Ritchie's The Covenant
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3432.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m2duGsKjBOl3BB8uFOTnRUzdEhg.jpg" group-title="Kurdish-Subtitle",The Hurt Locker
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3433.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lsasOSgYI85EHygtT5SvcxtZVYT.jpg" group-title="Kurdish-Subtitle",The Last Samurai
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3434.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3XNfYTW4XGscI81nXMSWGsQ8cpu.jpg" group-title="Kurdish-Subtitle",The Mountain Between Us (2017)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3435.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jFC4LS5qTAT3PinzdEzINfu1CV9.jpg" group-title="Kurdish-Subtitle",The Pope's Exorcist (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3436.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/34nDCQZwaEvsy4CFO5hkGRFDCVU.jpg" group-title="Kurdish-Subtitle",The Tomorrow War (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3437.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fClJQW8xn8wHOFqoA4jUn0PZh1f.jpg" group-title="Kurdish-Subtitle",Three Kings
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3438.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/921q4gPNN4J6UxvKaw6SCNBe3F8.jpg" group-title="Kurdish-Subtitle",Togo (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3439.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xUuHj3CgmZQ9P2cMaqQs4J0d4Zc.jpg" group-title="Kurdish-Subtitle",Top Gun (1986)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3440.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rJHC1RUORuUhtfNb4Npclx0xnOf.jpg" group-title="Kurdish-Subtitle",Uncharted (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3441.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bNo2mcvSwIvnx8K6y1euAc1TLVq.jpg" group-title="Kurdish-Subtitle",Greenland (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3554.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zsbolOkw8RhTU4DKOrpf4M7KCmi.jpg" group-title="Kurdish-Subtitle",Hidden Strike (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3555.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lCanGgsqF4xD2WA5NF8PWeT3IXd.jpg" group-title="Kurdish-Subtitle",Kandahar (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3556.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vloNTScJ3w7jwNwtNGoG8DbTThv.jpg" group-title="Kurdish-Subtitle",Maleficent: Mistress of Evil (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3557.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1UCOF11QCw8kcqvce8LKOO6pimh.jpg" group-title="Kurdish-Subtitle",Monster Hunter (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3558.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wFjboE0aFZNbVOF05fzrka9Fqyx.jpg" group-title="Kurdish-Subtitle",The Adam Project (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3559.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ep7dF4QR4Mm39LI958V0XbwE0hK.jpg" group-title="Kurdish-Subtitle",The Fault in Our Stars (2014)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3560.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vnRthEZz16Q9VWcP5homkHxyHoy.jpg" group-title="Kurdish-Subtitle",The Mother (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3561.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aSSJMnHknzKjlZ6zybwD7eyJ4Po.jpg" group-title="Kurdish-Subtitle",The Northman (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3562.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ejXBuNLvK4kZ7YcqeKqUWnCxdJq.jpg" group-title="Kurdish-Subtitle",Gold (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3563.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vBZ0qvaRxqEhZwl6LWmruJqWE8Z.jpg" group-title="Kurdish-Subtitle",The Creator
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3578.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sFJfiQ1Og1y0NNF6qmsBn3yWAsM.jpg" group-title="Kurdish-Subtitle",People's Wedding
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3579.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" group-title="Kurdish-Subtitle",Oppenheimer
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3580.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iwsMu0ehRPbtaSxqiaUDQB9qMWT.jpg" group-title="Kurdish-Subtitle",Expend4bles
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3581.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/c8B4DsVcFVDLVmbpHMHU3RjLNAV.jpg" group-title="Kurdish-Subtitle",Darkland: The Return
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3583.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qvGJK3lFzpifAdyIupMNdWNX0qr.jpg" group-title="Kurdish-Subtitle",Another Earth
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3849.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cvsXj3I9Q2iyyIo95AecSd1tad7.jpg" group-title="Kurdish-Subtitle",Creed III
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3850.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/26yQPXymbWeCLKwcmyL8dRjAzth.jpg" group-title="Kurdish-Subtitle",Devotion
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3851.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Bd4EUOqQDKZXA6Od5gkfzRNb0.jpg" group-title="Kurdish-Subtitle",Freelance
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3852.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/liLN69YgoovHVgmlHJ876PKi5Yi.jpg" group-title="Kurdish-Subtitle",Ghosted
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3853.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ulgKdif3ubMACDltr8VZy6fyVjW.jpg" group-title="Kurdish-Subtitle",Troll
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3854.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eebUPRI4Z5e1Z7Hev4JZAwMIFkX.jpg" group-title="Kurdish-Subtitle",12th Fail
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3869.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/exKj9XSFWLajZ6NI60Gxsj1qNuE.jpg" group-title="Kurdish-Subtitle",AKA
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3870.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7nQgIXi8BQSFASb15fWVQBTthgW.jpg" group-title="Kurdish-Subtitle",Inshallah a Boy
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3871.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v9ptnK7veQZQU5XxbfSLrKwgzgb.jpg" group-title="Kurdish-Subtitle",Leather Jacket Man
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3872.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jE5o7y9K6pZtWNNMEw3IdpHuncR.jpg" group-title="Kurdish-Subtitle",Napoleon
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3873.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fa1p2UyCrVVhQwg5Lmq45ipAo3N.jpg" group-title="Kurdish-Subtitle",Opponent
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3874.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tlcuhdNMKNGEVpGqBZrAaOOf1A6.jpg" group-title="Kurdish-Subtitle",Silent Night
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3875.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2e853FDVSIso600RqAMunPxiZjq.jpg" group-title="Kurdish-Subtitle",Society of the Snow
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3876.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7wgED7Yx9VLcNWSO91VgwicHmMD.jpg" group-title="Kurdish-Subtitle",Tiger 3
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3877.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b4Oe15CGLL61Ped0RAS9JpqdmCt.jpg" group-title="Kurdish-Subtitle",Dunkirk
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3881.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uFQbcR7h1stMlN1d3a7RmV0luLZ.jpg" group-title="Kurdish-Subtitle",The Hunger Games: Catching Fire
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3882.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kPRb1mbVHGop0egQ7153y0lhzGL.jpg" group-title="Kurdish-Subtitle",Dunki
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3918.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pk2d5ahR9g4R3YDlhNA5m1vHhFv.jpg" group-title="Kurdish-Subtitle",Stalingrad
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3919.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p16277624_p_v8_ae.jpg" group-title="Kurdish-Subtitle",T-34
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3920.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kScdQEwS9jPEdnO23XjGAtaoRcT.jpg" group-title="Kurdish-Subtitle",Dawn of the Planet of the Apes 2014
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3926.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cjLsuP75UDlRdJVMXzXg3TJ4umX.jpg" group-title="Kurdish-Subtitle",Rise of the Planet of the Apes
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3927.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mMA1qhBFgZX8O36qPPTC016kQl1.jpg" group-title="Kurdish-Subtitle",War for the Planet of the Apes
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3928.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5Onf4TW3mZn3oLeKVr9W4FGomQQ.jpg" group-title="Kurdish-Subtitle",Oblivion
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3940.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cOg3UT2NYWHZxp41vpxAnVCOC4M.jpg" group-title="Kurdish-Subtitle",Jack Reacher: Never Go Back
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3941.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8qSov4Y66aXtMSQoVh4iEi5wLnd.jpg" group-title="Kurdish-Subtitle",There's Something in the Barn
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3942.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nAnfWdvUXQemns5BR0Azi4z9o1t.jpg" group-title="Kurdish-Subtitle",13 Hours: The Secret Soldiers of Benghazi
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3943.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7lTnXOy0iNtBAdRP3TZvaKJ77F6.jpg" group-title="Kurdish-Subtitle",Aquaman and the Lost Kingdom (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3944.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hhvMTxlTZtnCOe7YFhod9uz3m37.jpg" group-title="Kurdish-Subtitle",Code 8 Part II (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3945.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AgHbB9DCE9aE57zkHjSmseszh6e.jpg" group-title="Kurdish-Subtitle",Damsel (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3946.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" group-title="Kurdish-Subtitle",Dune: Part Two (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3947.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4bPO9QGrB0csNrsS3YMHJz9AYb.jpg" group-title="Kurdish-Subtitle",Fantastic Four (2015)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3948.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/h3jYanWMEJq6JJsCopy1h7cT2Hs.jpg" group-title="Kurdish-Subtitle",Land of Bad (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3949.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/46sp1Z9b2PPTgCMyA87g9aTLUXi.jpg" group-title="Kurdish-Subtitle",Lift (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3950.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/blQaj6biyBMLo34cuFKKwbgjIBz.jpg" group-title="Kurdish-Subtitle",Locked In (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3951.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hu40Uxp9WtpL34jv3zyWLb5zEVY.jpg" group-title="Kurdish-Subtitle",No Way Up (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3952.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/owwNYUxjRwJdhjxCl6asIt0v9uV.jpg" group-title="Kurdish-Subtitle",Out of the Darkness (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3953.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5wAlO5zZ3IyzLBAf7cp5WejalmG.jpg" group-title="Kurdish-Subtitle",Prey (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3954.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ui4DrH1cKk2vkHshcUcGt2lKxCm.jpg" group-title="Kurdish-Subtitle",Rebel Moon — Part One: A Child of Fire
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3955.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cxevDYdeFkiixRShbObdwAHBZry.jpg" group-title="Kurdish-Subtitle",Rebel Moon — Part Two: The Scargiver
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3956.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tBUYDwiJVDcnjPneOitVetJk2Rt.jpg" group-title="Kurdish-Subtitle",Settlers (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3957.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5hnFFOWEchErNVr0wMLWFEob3q1.jpg" group-title="Kurdish-Subtitle",Spaceman (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3958.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5hnFFOWEchErNVr0wMLWFEob3q1.jpg" group-title="Kurdish-Subtitle",The Beekeeper2024
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3959.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4fKjh7zJrlAcZfIfNQCDvvrT5vN.jpg" group-title="Kurdish-Subtitle",Upgraded (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3960.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4eBiqmlak6K5nipdayoGRYH2ON5.jpg" group-title="Kurdish-Subtitle",Akelli (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3961.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/spWV1eRzlDxvai8LbxwAWR0Vst4.jpg" group-title="Kurdish-Subtitle",Arcadian (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3962.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg" group-title="Kurdish-Subtitle",Civil War (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3963.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tX3oIneivfQNwaxXAHgMchc3gYe.jpg" group-title="Kurdish-Subtitle",Croc Tsunami (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3964.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hkxxMIGaiCTmrEArK7J56JTKUlB.jpg" group-title="Kurdish-Subtitle",Godzilla Minus One (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3965.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lN6iCgTgpNlylelUctrA29wJx4W.jpg" group-title="Kurdish-Subtitle",Irena's Vow (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3966.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uyWC4yemHMJRcZ62VrTg6Y1UShn.jpg" group-title="Kurdish-Subtitle",Karmouz War (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3967.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wFAe7gA513Pi2meI4ECwf6YEKR1.jpg" group-title="Kurdish-Subtitle",Noryang: Deadly Sea (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3968.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oRvFzcagAcC6Q317xtV7QXzwBnj.jpg" group-title="Kurdish-Subtitle",Shaitaan (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3969.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tSz1qsmSJon0rqjHBxXZmrotuse.jpg" group-title="Kurdish-Subtitle",The Fall Guy (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3970.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nfs7DCYhgrEIgxKYbITHTzKsggf.jpg" group-title="Kurdish-Subtitle",The Iron Claw (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3971.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9OFF92pkqDgR5d5yp0JhdjXXwrc.jpg" group-title="Kurdish-Subtitle",The Red Ghost (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3972.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bcM2Tl5HlsvPBnL8DKP9Ie6vU4r.jpg" group-title="Kurdish-Subtitle",Atlas (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3978.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ote8HmQOgmoAfqFaqVKsEdgD2q4.jpg" group-title="Kurdish-Subtitle",Bade Miyan Chote Miyan (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3979.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iADOJ8Zymht2JPMoy3R7xceZprc.jpg" group-title="Kurdish-Subtitle",Furiosa: A Mad Max Saga (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3980.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xbKFv4KF3sVYuWKllLlwWDmuZP7.jpg" group-title="Kurdish-Subtitle",IF (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3981.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gAEUXC37vl1SnM7PXsHTF23I2vq.jpg" group-title="Kurdish-Subtitle",Tarot (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3982.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nP6RliHjxsz4irTKsxe8FRhKZYl.jpg" group-title="Kurdish-Subtitle",Bad Boys: Ride or Die (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3985.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6EtPToJlGpjyuIxkIoztnBXYFgJ.jpg" group-title="Kurdish-Subtitle",Mothers' Instinct (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3986.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/j0CWLFH50qVjEbPZ1TowFxjOVFW.jpg" group-title="Kurdish-Subtitle",Secrets of the Neanderthals (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3987.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/95p65Eb3meuWj8DhldOeIz3NLPF.jpg" group-title="Kurdish-Subtitle",The Goat Life (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3988.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2XoazCkD4gRlqkJK7q6TOTUx1ta.jpg" group-title="Kurdish-Subtitle",Tracers (2015)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3989.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a2xicU8DpKtRizOHjQLC1JyCSRS.jpg" group-title="Kurdish-Subtitle",X-Men: The Last Stand (2006)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3990.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yrpPYKijwdMHyTGIOd1iK1h0Xno.jpg" group-title="Kurdish-Subtitle",A Quiet Place: Day One (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4018.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4eBiqmlak6K5nipdayoGRYH2ON5.jpg" group-title="Kurdish-Subtitle",Akelli (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4019.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/niVtvS9Kf8G1VDPSqurqHkaSSwm.jpg" group-title="Kurdish-Subtitle",Art of Love (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4020.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg" group-title="Kurdish-Subtitle",Deadpool & Wolverine (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4021.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/to0spRl1CMDvyUbOnbb4fTk3VAd.jpg" group-title="Kurdish-Subtitle",Deadpool 2 (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4022.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3E53WEZJqP6aM84D8CckXx4pIHw.jpg" group-title="Kurdish-Subtitle",Deadpool (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4023.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gKkl37BQuKTanygYQG1pyYgLVgf.jpg" group-title="Kurdish-Subtitle",Kingdom of the Planet of the Apes (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4024.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qTb6sSRt8Pw96JTan8ezU2xO0FU.jpg" group-title="Kurdish-Subtitle",The Bikeriders (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4025.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yOr7RxHw15MMXNxGMXSmngDqHyI.jpg" group-title="Kurdish-Subtitle",The Boy Who Harnessed the Wind (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4026.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2mtQwJKVKQrZgTz49Dizb25eOQQ.jpg" group-title="Kurdish-Subtitle",X-Men: Apocalypse (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4027.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/e5C1J8mKX4aHy6GOczK6iTwqodP.jpg" group-title="Kurdish-Subtitle",Any Day Now (2012)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4029.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ktofZ9Htrjiy0P6LEowsDaxd3Ri.jpg" group-title="Kurdish-Subtitle",Furious 7 (2015)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4031.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rstcAnBeCkxNQjNp3YXrF6IP1tW.jpg" group-title="Kurdish-Subtitle",Kalki 2898-AD (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4032.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5aj8vVGFwGVbQQs26ywhg4Zxk2L.jpg" group-title="Kurdish-Subtitle",Longlegs (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4033.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fttoFfKikQMwIoV3UVvlCvBhbUw.jpg" group-title="Kurdish-Subtitle",Project Silence (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4034.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ww0h7mVg9AdPEMjRJKAic1w3ELa.jpg" group-title="Kurdish-Subtitle",The Fortress (2017)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4035.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5RvNjlDufqUBH3iHBPb1cS53wXl.jpg" group-title="Kurdish-Subtitle",The Beast Within (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4036.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pjnD08FlMAIXsfOLKQbvmO0f0MD.jpg" group-title="Kurdish-Subtitle",Twisters (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4037.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jloyGeVYZSxM9zsLFvVOWuj2ey4.jpg" group-title="Kurdish-Subtitle",Battle: Los Angeles (2011)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4167.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4shf5Alq4KWCKqrAAQe0JGJHYp5.jpg" group-title="Kurdish-Subtitle",Legend (2015)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4168.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/clRnzMsFoMIdC7I5JsG6dnnHH8l.jpg" group-title="Kurdish-Subtitle",Mowgli: Legend of the Jungle (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4169.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/82yci18F8ebf3rnPXoI32azsa1D.jpg" group-title="Kurdish-Subtitle",Ragnarok (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4170.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wliwz6dGTcbtAKl3KUPW4kIxxT3.jpg" group-title="Kurdish-Subtitle",The Maze (2010)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4171.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kocvIT68A1NoqxmQVXUqlGLAG3Q.jpg" group-title="Kurdish-Subtitle",World War Z (2013)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4172.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xDZUW23Gvt5mDNutSKswaL8OQJe.jpg" group-title="Kurdish-Subtitle",Alligator Blood (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4190.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/253Bw5I3Zj3e2thCThjO7byEUCL.jpg" group-title="Kurdish-Subtitle",Braven (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4191.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zppCfYBl0kRTpD9T0KTlZG5ZpWw.jpg" group-title="Kurdish-Subtitle",Himalaya (1999)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4192.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vpnVM9B6NMmQpWeZvzLvDESb2QY.jpg" group-title="Kurdish-Subtitle",Inside Out 2 (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4193.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cSMdFWmajaX4oUMLx7HEDI84GkP.jpg" group-title="Kurdish-Subtitle",It Ends with Us (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4194.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vLHJMSY7nCSHD46fgQG8MMxbWh2.jpg" group-title="Kurdish-Subtitle",Munjya (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4195.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kDijoX2DQlymtUL44lCxJ1JLsGL.jpg" group-title="Kurdish-Subtitle",Out Come the Wolves (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4196.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nCRUQcbBs6Ix6YaBeCgC9OwE0mt.jpg" group-title="Kurdish-Subtitle",Polar Bear (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4197.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8wm53EpaTLzQuJ3F19H5AwG3Fhl.jpg" group-title="Kurdish-Subtitle",Prey (2007)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4198.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sN7qH8ynEmcodtgPBwKyd2VbFr6.jpg" group-title="Kurdish-Subtitle",Secret Zoo (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4199.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2FYgVPS5LD4HpcI9vwZrXD0IVjp.jpg" group-title="Kurdish-Subtitle",Stree 2: Sarkate Ka Aatank (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4200.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1H1y9ZiqNFaLgQiRDDZLA55PviW.jpg" group-title="Kurdish-Subtitle",The Book of Eli (2010)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4201.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jwoaKYVqPgYemFpaANL941EF94R.jpg" group-title="Kurdish-Subtitle",Trap (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4203.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/coeTvXKAYZlrcIfsCfYV5Hw1npu.jpg" group-title="Kurdish-Subtitle",Zero Dark Thirty (2012)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4204.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pbVcZmmcfqk35Q9hNxRoR7JPiVp.jpg" group-title="Kurdish-Subtitle",Sector 36 (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4205.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4q2hz2m8hubgvijz8Ez0T2Os2Yv.jpg" group-title="Kurdish-Subtitle",A Quiet Place Part II (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4289.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fapXd3v9qTcNBTm39ZC4KUVQDNf.jpg" group-title="Kurdish-Subtitle",Angel Has Fallen (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4290.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kwB7d51AIcyzPOBOHLCEZJkmPhQ.jpg" group-title="Kurdish-Subtitle",Black Widow (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4291.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3xFxGodKPMFLheS8rujFSmLfcq4.jpg" group-title="Kurdish-Subtitle",Bridge to Terabithia (2007)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4292.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6FzOcNh6hdn9MNsuqpR6o9jCucM.jpg" group-title="Kurdish-Subtitle",Chaos Walking (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4293.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hRMfgGFRAZIlvwVWy8DYJdLTpvN.jpg" group-title="Kurdish-Subtitle",Don't Breathe 2 (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4294.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5vePsmbekQ1ysXS6f0lhzgCwvc4.jpg" group-title="Kurdish-Subtitle",Escape from Pretoria (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4295.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lFByFSLV5WDJEv3KabbdAF959F2.jpg" group-title="Kurdish-Subtitle",Eternals (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4296.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lFByFSLV5WDJEv3KabbdAF959F2.jpg" group-title="Kurdish-Subtitle",HuseFree Guy.2021
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4297.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9dKCd55IuTT5QRs989m9Qlb7d2B.jpg" group-title="Kurdish-Subtitle",Jungle Cruise (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4298.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg" group-title="Kurdish-Subtitle",La La Land (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4299.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qqBB1tAi345mXMhLwLJpd7LWLRP.jpg" group-title="Kurdish-Subtitle",Laal Singh Chaddha (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4300.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/t1KPGlW0UGd0m515LPQmk2F4nu1.jpg" group-title="Kurdish-Subtitle",Legends of the Fall (1994)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4301.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AcKVlWaNVVVFQwro3nLXqPljcYA.jpg" group-title="Kurdish-Subtitle",Nope (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4302.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg" group-title="Kurdish-Subtitle",Once Upon a Time... in Hollywood (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4303.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qwoGfcg6YUS55nUweKGujHE54Wy.jpg" group-title="Kurdish-Subtitle",Pirates of the Caribbean: Dead Men Tell No Tales (2017)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4304.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/TnOeov4w0sTtV2gqICqIxVi74V.jpg" group-title="Kurdish-Subtitle",Project Power (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4305.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ilHG4EayOVoYeKqslspY3pR4wzC.jpg" group-title="Kurdish-Subtitle",Run (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4306.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/52ml62vClzrlqvXZq2FEW6UF6c1.jpg" group-title="Kurdish-Subtitle",Skyscraper (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4307.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aCIFMriQh8rvhxpN1IWGgvH0Tlg.jpg" group-title="Kurdish-Subtitle",Tenet (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4308.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rJPGPZ5soaG27MK90oKpioSiJE2.jpg" group-title="Kurdish-Subtitle",The Contractor (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4309.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pj6UQPrtmC0snzPeU1HUhGWTgz6.jpg" group-title="Kurdish-Subtitle",The Ice Road (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4310.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8aF0iAKH9MJMYAZdi0Slg77RYa2.jpg" group-title="Kurdish-Subtitle",The Ministry of Ungentlemanly Warfare (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4311.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cjr4NWURcVN3gW5FlHeabgBHLrY.jpg" group-title="Kurdish-Subtitle",The Old Guard (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4312.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wbGlMrymGFhYE8CTDVc7xwPUD6j.jpg" group-title="Kurdish-Subtitle",The Corpse of Anna Fritz (2015)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4313.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6GCOpT8QcNzup09TAMmvvk22LTR.jpg" group-title="Kurdish-Subtitle",Tom Clancy's Without Remorse (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4314.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mFnfTVADj8yOxwzprYOmTPselk8.jpg" group-title="Kurdish-Subtitle",Capernaum (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4315.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/74xTEgt7R36Fpooo50r9T25onhq.jpg" group-title="Kurdish-Subtitle",The Batman (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4316.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/neMZH82Stu91d3iqvLdNQfqPPyl.jpg" group-title="Kurdish-Subtitle",The Lost City (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4317.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fDAEJr4WLZLJQmckA2JZNICt0u3.jpg" group-title="Kurdish-Subtitle",The Mechanic (2011)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4318.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qpdFKDvJS7oLKTcBLXOaMwUESbs.jpg" group-title="Kurdish-Subtitle",Azrael (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4319.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fYtIWhTDgPTcutD24f53Dcc7BAE.jpg" group-title="Kurdish-Subtitle",Spectral (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4320.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gBenxR01Uy0Ev9RTIw6dVBPoyQU.jpg" group-title="Kurdish-Subtitle",Subservience (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4321.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fEhrg0uQqhmHUDRqODxxvRPipfB.jpg" group-title="Kurdish-Subtitle",Sylvia (2003)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4322.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/izuzUb0sDokqp9o8utVfsrSJuy5.jpg" group-title="Kurdish-Subtitle",The Platform 2 (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4323.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wrlXEuW40Mq6n9ESvGCU0oxaxfj.jpg" group-title="Kurdish-Subtitle",The Greatest of All Time (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4324.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8ZX18L5m6rH5viSYpRnTSbb9eXh.jpg" group-title="Kurdish-Subtitle",The Platform (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4325.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hL2uecLh2rTTbuVbOriXP0PhqIJ.jpg" group-title="Kurdish-Subtitle",7500 (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4326.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zctubRROrjE9HcsZ8FBCYBnmCvc.jpg" group-title="Kurdish-Subtitle",An Audience with Adele (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4327.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tHuz3hJdlspicxjE1y2RZXGbVNm.jpg" group-title="Kurdish-Subtitle",Bargain part.1 (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4328.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tuGlQkqLxnodDSk6mp5c2wvxUEd.jpg" group-title="Kurdish-Subtitle",District 9 (2009)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4329.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s9sUK1vAaOcxJfKzNTszrNkPhkH.jpg" group-title="Kurdish-Subtitle",Emancipation (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4330.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/niw2AKHz6XmwiRMLWaoyAOAti0G.jpg" group-title="Kurdish-Subtitle",Infinite (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4331.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/d9nBoowhjiiYc4FBNtQkPY7c11H.jpg" group-title="Kurdish-Subtitle",M3GAN (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4332.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w46Vw536HwNnEzOa7J24YH9DPRS.jpg" group-title="Kurdish-Subtitle",My Fault (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4333.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3EpZ2ksjijmdr8BhISP03PYzNFW.jpg" group-title="Kurdish-Subtitle",Never Let Go (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4334.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b1FA9I8c12UTU3a5YCi1MUtAWnu.jpg" group-title="Kurdish-Subtitle",Sarfira (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4335.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/33VdppGbeNxICrFUtW2WpGHvfYc.jpg" group-title="Kurdish-Subtitle",The Call of the Wild (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4336.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qVCBMg4ZuLPnWhIWJHD9IP4nIuY.jpg" group-title="Kurdish-Subtitle",The Message (1976)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4337.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg" group-title="Kurdish-Subtitle",Titanic (1997)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4338.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lOqxIxX6tSjEB7J5mqktFxPhUZy.jpg" group-title="Kurdish-Subtitle",Vedaa (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4339.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/k50gYFDfpAyxcIGjWjnXAaOM81e.jpg" group-title="Kurdish-Subtitle",Waiting for the Barbarians (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4340.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8sTRV7Hsn4kiMnG7BAscxTxzlxW.jpg" group-title="Kurdish-Subtitle",1988 (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4341.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2cxhvwyEwRlysAmRH4iodkvo0z5.jpg" group-title="Kurdish-Subtitle",Gladiator II (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4374.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1GvBhRxY6MELDfxFrete6BNhBB5.jpg" group-title="Kurdish-Subtitle",Kraven the Hunter (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4375.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/y1xm0jMIlx9Oo2a3jWNyLGm43sJ.jpg" group-title="Kurdish-Subtitle",Levels (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4376.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lurEK87kukWNaHd0zYnsi3yzJrs.jpg" group-title="Kurdish-Subtitle",Mufasa: The Lion King (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4377.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dnKod1VGfTR44CCvsABd8D0ifVK.jpg" group-title="Kurdish-Subtitle",Sijjin (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4378.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vGXptEdgZIhPg3cGlc7e8sNPC2e.jpg" group-title="Kurdish-Subtitle",Venom: The Last Dance (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4379.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.MOONBUG.KIDS.png" group-title="OSN",OSN Moonbug Kids
+http://185.166.24.214:8080/live/onlinetv/onlinetv/344.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.NEWS.png" group-title="OSN",OSN Sky News FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/350.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.MOVIES.KIDS.png" group-title="OSN",OSN Movies Kids FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/359.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.YAHALA.png" group-title="OSN",OSN Yahala FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/362.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.CRIME.png" group-title="OSN",Osn crime FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/377.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.DISNEY.CHANNEL.png" group-title="OSN",OSN Disney Channel FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/383.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.DISNEY.JUNIOR.png" group-title="OSN",OSN Disney Junior FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/384.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.NICK.JR.png" group-title="OSN",OSN Nick Jr FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/386.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.KIDS.ZONE.png" group-title="OSN",OSN Kids Zone FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/387.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.BABY.png" group-title="OSN",OSN Baby FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/389.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.NATIONAL.GEOGRAPHIC.png" group-title="OSN",OSN National Geographic FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/397.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.NATIONAL.GEOGRAPHIC.WILD.png" group-title="OSN",OSN National Geographic Wild FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/398.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.MOVIES.FAMILY.png" group-title="OSN",Osn movie family
+http://185.166.24.214:8080/live/onlinetv/onlinetv/404.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.DISCOVERY.png" group-title="OSN",OSN Discovery
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1728.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ALFA.ALFANN.png" group-title="OSN",OSN Alfa Al Fann FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3065.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ALFA.ALYOUM.png" group-title="OSN",OSN Alfa Alyoum FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3066.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ALFA.CINEMA1.png" group-title="OSN",OSN Alfa Cinema 1 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3067.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ALFA.CINEMA2.png" group-title="OSN",OSN Alfa Cinema 2 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3068.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ALFA.MUSALSALAT.png" group-title="OSN",OSN Alfa Musalsalat FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3069.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ALFA.MUSALSALAT2.png" group-title="OSN",OSN Alfa Musalsalat +2 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3070.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ART.AFLAM1.png" group-title="OSN",OSN Art Aflam 1 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3071.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ART.AFLAM2.png" group-title="OSN",OSN Art Aflam 2 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3072.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ART.HEKAYAT1.png" group-title="OSN",OSN Art Hekayat 1 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3073.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ART.HEKAYAT2.png" group-title="OSN",OSN Art Hekayat 2 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3074.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ART.CINEMA.png" group-title="OSN",OSN Art Cinema FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3075.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.COMEDY.png" group-title="OSN",OSN Comedy
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3077.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.CRIME.INVESTIGATION.png" group-title="OSN",OSN Crime Investigation FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3078.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.DISCOVERY.IDX.png" group-title="OSN",OSN Discovery IDX FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3079.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.DISCOVERY.SC.png" group-title="OSN",OSN Discovery SC FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3080.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.E.png" group-title="OSN",OSN E! FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3082.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.GINX.ESPORT.png" group-title="OSN",OSN Ginx eSports
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3083.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.NOW.png" group-title="OSN",OSN Now
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3084.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.HISTORY2.png" group-title="OSN",OSN History 2 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3085.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.HISTORY.png" group-title="OSN",OSN History FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3086.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.MEZZE.png" group-title="OSN",OSN MEZZE
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3088.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.MOVIES.ACTION.png" group-title="OSN",OSN movies action FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3089.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.MOVIES.HOLLYWOOD.png" group-title="OSN",OSN Movies hollywood
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3090.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.MOVIES.PREMIERE.png" group-title="OSN",OSN Movies Premiere
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3091.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.NICKELODEON.png" group-title="OSN",OSN Nickelodeon FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3093.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.NICKTOON.png" group-title="OSN",OSN NickToon FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3094.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.STAR.MOVIES.png" group-title="OSN",OSN Star Movies FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3096.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.STAR.WORLD.png" group-title="OSN",OSN Star World FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3097.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.TFC.png" group-title="OSN",OSN TFC
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3098.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.TLC.png" group-title="OSN",OSN TLC
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3099.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.VH+1.png" group-title="OSN",OSN VH+1
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3100.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.YAHALA.AFLAM.png" group-title="OSN",OSN Yahala Aflam FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3101.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.YAHALA.BILARABI.png" group-title="OSN",OSN Yahala Bil Arabi
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3102.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.ALFA.ALSAFWA.png" group-title="OSN",Osn Alfa al safwa
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3575.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/OSN/OSN.SHOWCASE.png" group-title="OSN",Osn showcase
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3577.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.DRAMA.png" group-title="MBC",MBC Drama+ HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3111.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC1.HD.png" group-title="MBC",MBC 1 HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1715.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC2.HD.png" group-title="MBC",MBC 2 HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1716.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC3.HD.png" group-title="MBC",MBC 3 4K
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1710.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC4.HD.png" group-title="MBC",MBC 4 HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1785.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC5.4K.png" group-title="MBC",MBC 5 4K
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1786.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.ACTION.png" group-title="MBC",MBC Action
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1711.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.BOLLYWOOD.png" group-title="MBC",MBC BOLLYWOOD HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1791.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.IRAQ.HD.png" group-title="MBC",MBC Iraq HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1792.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.WANASH.HD.png" group-title="MBC",MBC WANASH HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1796.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/SPACETOON.4K.png" group-title="MBC",MBC SPACETOON 4K
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1797.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.CN.HD.png" group-title="MBC",MBC CN HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1798.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/PANORAMA.HD.png" group-title="MBC",MBC PANORAMA HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3105.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.PERSIA.HD.png" group-title="MBC",MBC Persia HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3108.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.LBCI.HD.png" group-title="MBC",MBC LBCI HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3107.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.MASR1.png" group-title="MBC",MBC Masr 1 HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3110.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.MASR2.HD.png" group-title="MBC",MBC Masr 2 HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3109.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.DRAMA.png" group-title="MBC",MBC Drama HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3112.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/MBC/MBC.MAX.png" group-title="MBC",MBC MAX HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3115.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS.GLOBAL.png" group-title="beIN Sports",beIN Sports Global
+http://185.166.24.214:8080/live/onlinetv/onlinetv/422.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS.NEWS.png" group-title="beIN Sports",beIN Sports News
+http://185.166.24.214:8080/live/onlinetv/onlinetv/405.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS1.png" group-title="beIN Sports",beIN SPORTS 1 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/409.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS2.png" group-title="beIN Sports",beIN SPORTS 2 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/410.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS3.png" group-title="beIN Sports",beIN SPORTS 3 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/411.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS4.png" group-title="beIN Sports",beIN SPORTS 4 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/412.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS5.png" group-title="beIN Sports",beIN SPORTS 5 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/413.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS6.png" group-title="beIN Sports",beIN SPORTS 6 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/414.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS7.png" group-title="beIN Sports",beIN SPORTS 7 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/415.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS8.png" group-title="beIN Sports",beIN SPORTS 8 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2132.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS9.png" group-title="beIN Sports",beIN SPORTS 9 FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/407.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.NBA.png" group-title="beIN Sports",beIN SPORTS NBA FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/418.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS.ENGLISH1.png" group-title="beIN Sports",beIN SPORTS 1 English FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/416.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS.ENGLISH2.png" group-title="beIN Sports",BeIN SPORTS 2 English FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/417.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS.FRENCH1.png" group-title="beIN Sports",beIN SPORTS 1 French FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/419.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS.FRENCH2.png" group-title="beIN Sports",beIN SPORTS 2 French FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/420.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SPORTS.FRENCH3.png" group-title="beIN Sports",beIN SPORTS 3 French FHD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/421.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.EXTRA1.png" group-title="beIN Sports",beIN Sport EXTRA 1
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3138.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.EXTRA2.png" group-title="beIN Sports",beIN Sport EXTRA 2
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3139.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SERIES.HD1.png" group-title="beIN Sports",SERIE A 1 HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/423.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/ARABI/AL.Thmanyah.png" group-title="Al Thmania",AL Thamania 1
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4389.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/ARABI/AL.Thmanyah.png" group-title="Al Thmania",AL Thamania 2
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4390.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.MOVIES.PREMIERE1.png" group-title="beIN Entertainment",BeIN Movies Premiere 1 HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1657.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.MOVIES2.ACTION.png" group-title="beIN Entertainment",BeIN Movies 2 Action HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1658.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.MOVIES3.DRAMA.png" group-title="beIN Entertainment",BeIN Movies 3 Drama HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/1659.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.BARAIM.HD.png" group-title="beIN Entertainment",Bein Bara3m
+http://185.166.24.214:8080/live/onlinetv/onlinetv/230.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.FATAFEAT.HD.png" group-title="beIN Entertainment",BeIN Fatafeat HD 
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2606.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/BEIN/BEIN.SERIES.HD1.png" group-title="beIN Entertainment",Bein Series 1
+http://185.166.24.214:8080/live/onlinetv/onlinetv/234.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/HBO/HBOACTION.png" group-title="HBO",HBO ACTION 1
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4359.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/HBO/HBOACTION.png" group-title="HBO",HBO ACTION 2
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4360.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/HBO/HBOACTION.png" group-title="HBO",HBO ACTION 3
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4361.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg" group-title="Animation ",Coco (2017)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2115.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg" group-title="Animation ",Finding Nemo (2003)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2116.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg" group-title="Animation ",How to Train Your Dragon (2010)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2117.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lRHE0vzf3oYJrhbsHXjIkF4Tl5A.jpg" group-title="Animation ",Inside Out (2015)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2118.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q125RHUDgR4gjwh1QkfYuJLYkL.jpg" group-title="Animation ",Klaus (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2119.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sgheSKxZkttIe8ONsf2sWXPgip3.jpg" group-title="Animation ",Monsters, Inc. (2001)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2120.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/npHNjldbeTHdKKw28bJKs7lzqzj.jpg" group-title="Animation ",Ratatouille (2007)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2121.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hm58Jw4Lw8OIeECIq5qyPYhAeRJ.jpg" group-title="Animation ",Soul (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2122.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg" group-title="Animation ",Spider-Man: Into the Spider-Verse (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2123.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2LqaLgk4Z226KkgPJuiOQ58wvrm.jpg" group-title="Animation ",The Incredibles (2004)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2124.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ct04FCFLPImNG5thcPLRnVsZlmS.jpg" group-title="Animation ",The Iron Giant (1999)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2125.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sVJME5R1NmTXtbdnAxYPx7Xa7kr.jpg" group-title="Animation ",The Lion King 1½ (2004)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2126.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg" group-title="Animation ",Toy Story 3 (2010)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2127.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eAdO0qa9m0NFSVLZ26PvCwmPlsr.jpg" group-title="Animation ",Up (2009)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2128.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zSDCorl36ZjAaUzADHLo5b8UfBu.jpg" group-title="Animation ",WALL·E (2008)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2129.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ehAKuE48okTuonq6TpsNQj8vFTC.jpg" group-title="Animation ",Wolfwalkers (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2130.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hlK0e0wAQ3VLuJcsfIYPvb4JVud.jpg" group-title="Animation ",Zootopia (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2131.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6nfkIJB0mIjM9hGL0jPTAOS879P.jpg" group-title="Animation ",Despicable Me (2010)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2144.mkv
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5Fh4NdoEnCjCK9wLjdJ9DJNFl2b.jpg" group-title="Animation ",Despicable Me 2 (2013)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2145.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6t3YWl7hrr88lCEFlGVqW5yV99R.jpg" group-title="Animation ",Despicable Me 3 (2017)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2146.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3UVe8NL1E2ZdUZ9EDlKGJY5UzE.jpg" group-title="Animation ",Finding Dory (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2147.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kgwjIb2JDHRhNk13lmSxiClFjVk.jpg" group-title="Animation ",Frozen (2013)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2148.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mINJaa34MtknCYl5AjtNJzWj8cD.jpg" group-title="Animation ",Frozen II (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2149.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cXOLaxcNjNAYmEx1trZxOTKhK3Q.jpg" group-title="Animation ",Ice Age: Dawn of the Dinosaurs (2009)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2150.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg" group-title="Animation ",Ice Age (2002)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2151.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1f2NVAAemkBGqZUOz5YePHuwz9O.jpg" group-title="Animation ",Ice Age: Collision Course (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2152.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xbz175lbovEnqIMEjhJquh3rRni.jpg" group-title="Animation ",Ice Age: Continental Drift (2012)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2153.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vdluBXie4qDvh0dFX2Fpq8v16it.jpg" group-title="Animation ",Ice Age: The Meltdown (2006)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2154.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mtqqD00vB4PGRt20gWtGqFhrkd0.jpg" group-title="Animation ",Kung Fu Panda 2 (2011)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2155.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg" group-title="Animation ",Kung Fu Panda (2008)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2156.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pKrwkydrXKDX9rpMdzwqFQQLRfI.jpg" group-title="Animation ",Kung Fu Panda 3 (2016)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2157.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/94dkWGy17019vslAQpiKwA24uwS.jpg" group-title="Animation ",Madagascar (2005)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2158.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cF3NBLvutUyhliNcnnhNdX4NI9U.jpg" group-title="Animation ",Madagascar 3: Europe's Most Wanted (2012)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2159.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/agRbLOHgN46TQO4YdKR462iR7To.jpg" group-title="Animation ",Madagascar: Escape 2 Africa (2008)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2160.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/A5MP1guV8pbruieG0tnpPIbaJtt.jpg" group-title="Animation ",Rango (2011)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2161.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ym7Kst6a4uodryxqbGOxmewF235.jpg" group-title="Animation ",Tangled (2010)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2162.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zzXFM4FKDG7l1ufrAkwQYv2xvnh.jpg" group-title="Animation ",The Ice Age Adventures of Buck Wild (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2163.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tePFnZFw5JvjwjQjaKkqDPNMLPU.jpg" group-title="Animation ",The Lorax (2012)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2164.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5yCQvhFuFPY0pACxoUpLUlYCxop.jpg" group-title="Animation ",The Son of Bigfoot (2017)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2165.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uXDfjJbdP4ijW5hWSBrPrlKpxab.jpg" group-title="Animation ",Toy Story (1995)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2166.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eVGu0zsezaSCuN67zgNhzjeNI9Z.jpg" group-title="Animation ",Toy Story 2 (1999)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2167.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AbbXspMOwdvwWZgVN0nabZq03Ec.jpg" group-title="Animation ",Toy Story 3 (2010)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2168.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/w9kR8qbmQ01HwnvK4alvnQ2ca0L.jpg" group-title="Animation ",Toy Story 4 (2019)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2169.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iukkUikRxktNzaK89PyQ1ioPVdm.jpg" group-title="Animation ",Partysaurus Rex (2012)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2170.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vpbaStTMt8qqXaEgnOR2EE4DNJk.jpg" group-title="Animation ",Up (2009)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2171.mkv
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9VawiITTFZpF2dEAEW9WyHaD7Cl.jpg" group-title="Persian Movies (Kurdish-SUB)",Alafzar 
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2768.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uNB16Kee2KOTo8VPLSfDhnin25q.jpg" group-title="Persian Movies (Kurdish-SUB)",Asphyxia
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2769.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z2AFU8rv7HmNosDvnVcMrG7OlVN.jpg" group-title="Persian Movies (Kurdish-SUB)",The Salesman
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2770.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sUMz8VvIe8uqYIl5qPjR20QSJww.jpg" group-title="Persian Movies (Kurdish-SUB)",Walnut Tree
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2771.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wQVvASmpm8jGhJBQU20OkoMcNzi.jpg" group-title="Persian Movies (Kurdish-SUB)",A Separation
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2772.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9OA5Fe1Sz7M1juNY9c059BRLEPw.jpg" group-title="Persian Movies (Kurdish-SUB)",Gasht-e ershad 3
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2773.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yp5OBTfO4oTMpoaPLvdRoy75MAM.jpg" group-title="Persian Movies (Kurdish-SUB)",Just 6.5
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2774.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/onQUSikPNXVvoT3wCLzHgiOPrHT.jpg" group-title="Persian Movies (Kurdish-SUB)",Leila's Brothers
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2775.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zpdRx5sBBuyLbvG7uwj6pk1EMNU.jpg" group-title="Persian Movies (Kurdish-SUB)",Lottery
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2776.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ua4QaktLoEHdv59IHjYrEGt99ar.jpg" group-title="Persian Movies (Kurdish-SUB)",Sheeple
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2777.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pEjtKTLaUQ7KfQvGe67B1iM9QdT.jpg" group-title="Persian Movies (Kurdish-SUB)",The Warden
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2778.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4ByQbLDXowSVuenBGwG2RV71wRw.jpg" group-title="Persian Movies (Kurdish-SUB)",The Guidance Patrol
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2779.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x7NUQTz99PaFOYkbKP4RtoYj1yt.jpg" group-title="Persian Movies (Kurdish-SUB)",I'm Not Angry!
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2781.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oy0KMmuGr3pnobRZo5eZSvlmtg9.jpg" group-title="Persian Movies (Kurdish-SUB)",Life and a Day
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2782.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://mag.cinematicket.org/wp-content/uploads/2022/03/Poster-Shadravan-Insta.jpg" group-title="Persian Movies (Kurdish-SUB)",Shadravan 2022
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2784.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aVwAXdXDApIjZVA5hS3ZKZLhn1R.jpg" group-title="Persian Movies (Kurdish-SUB)",When the Moon Was Full
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2785.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z9fFlVsH3hNCQiwGy7119CwWxo0.jpg" group-title="Persian Movies (Kurdish-SUB)",Sophie and the Mad
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2786.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wFEiIKWWlJKgP08Lanpum17K0sa.jpg" group-title="Persian Movies (Kurdish-SUB)",Sun Children
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2787.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://m.media-amazon.com/images/M/MV5BNWU0MWYyYjgtYjFkNC00OWY5LWE4NTItY2RkZGE4NmU0MDc2XkEyXkFqcGdeQXVyNjkxOTM4ODY@._V1_.jpg" group-title="Persian Movies (Kurdish-SUB)",Bomb- A Love Story (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2783.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f1okBIrwBiq7UguLOqArQxq4Ae7.jpg" group-title="Persian Movies (Kurdish-SUB)",The Pig's Gene
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2979.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ze8BcYkaG2fKUM11otESkYDNtvU.jpg" group-title="Persian Movies (Kurdish-SUB)",Ablagh
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2980.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a9HMKyPy6d0e34a653tGM0QUyPV.jpg" group-title="Persian Movies (Kurdish-SUB)",Golden Blood
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2981.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/ZzjKvN4/download-1.jpg" group-title="Persian Movies (Kurdish-SUB)",Lantouri
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2982.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/s12h83J/MV5-BMWY0-YTVi-Yj-Yt-MWQ0-NS00-OWIz-LTky-NDAt-Zm-Yw-ODI4-MGY0-Y2-Nj-Xk-Ey-Xk-Fqc-Gde-QXVy-Njkx-OTM4.jpg" group-title="Persian Movies (Kurdish-SUB)",Labyrinth 2019
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/2983.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://m.media-amazon.com/images/M/MV5BNmZmZDI5ODUtN2VhMC00Nzk1LWIwYTktMjBkYTgzOTNjM2IzXkEyXkFqcGdeQXVyMTAxODQ2NDU1._V1_.jpg" group-title="Persian Movies (Kurdish-SUB)",3 Puffs (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3564.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pg97PLgRSWAyDsYRmqs9PU6HtTk.jpg" group-title="Persian Movies (Kurdish-SUB)",Bone Marrow (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3565.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ot5P9Y21U2zfCsNhQ6BugIYvOKL.jpg" group-title="Persian Movies (Kurdish-SUB)",Conjugal Visit (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3566.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9VawiITTFZpF2dEAEW9WyHaD7Cl.jpg" group-title="Persian Movies (Kurdish-SUB)",Grassland (2022)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3567.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zIOpaLG0LmWK13mYVlTnNBHxbDc.jpg" group-title="Persian Movies (Kurdish-SUB)",Kejal (2018)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3568.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aCpxocsxyBkLI0Jt2EssiiZ1CeP.jpg" group-title="Persian Movies (Kurdish-SUB)",Orca (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3569.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5kd9cVF8jZF4h8d8b5Twob92AKK.jpg" group-title="Persian Movies (Kurdish-SUB)",Titi (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3570.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pjR1n7gHasF9bsUgSE0CLRiDD7Y.jpg" group-title="Persian Movies (Kurdish-SUB)",World War III (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3571.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9Rx85qV9gNmmBsD0ifWGyxXy8iT.jpg" group-title="Persian Movies (Kurdish-SUB)",Zalava (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3572.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4PLUhsWNA8iV1E4OLTgh7ix4bru.jpg" group-title="Persian Movies (Kurdish-SUB)",Zero Day (2020)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3573.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1PrlKvPUbDQAqFQBCyyt68hLLl.jpg" group-title="Persian Movies (Kurdish-SUB)",Death Race: Beyond Anarchy
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3582.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iGsBOd9aXPcRAkSODEZBMX5lMTU.jpg" group-title="Persian Movies (Kurdish-SUB)",Subtraction
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3584.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fNX16LDjHEzssSkSqQxYdKehyfN.jpg" group-title="Persian Movies (Kurdish-SUB)",No Prior Appointment
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3585.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dP9GfqZQ0wNsTKX8kFoGfSUFqU2.jpg" group-title="Persian Movies (Kurdish-SUB)",Amphibious
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3808.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/b8jjhIU5JPeikDHv3TrOS7rMnXf.jpg" group-title="Persian Movies (Kurdish-SUB)",Jandar
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3809.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gUrgSckwMMjtYLzOTPRSEkpDWvK.jpg" group-title="Persian Movies (Kurdish-SUB)",Swear
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3810.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bgMmm7pyYSjHnI3UtGPn0cMdvU9.jpg" group-title="Persian Movies (Kurdish-SUB)",Watching This Movie Is a Crime!
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3811.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tRyIb2UlmQpjIeYwvkph8GHZ7Dt.jpg" group-title="Persian Movies (Kurdish-SUB)",Nargesi (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3983.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/GyAxISIp1gsdWOJxy7kVix1heY.jpg" group-title="Persian Movies (Kurdish-SUB)",Bodiless (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3984.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lQrXFQSlBnVtPuszbQklSiI9LzH.jpg" group-title="Persian Movies (Kurdish-SUB)",Searing Summer (2017)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4017.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.kurdcinama.com/Wenekan_KS/3024141782024_IMG_6424.jpeg" group-title="Persian Movies (Kurdish-SUB)",Majority 2022
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4028.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1kboERE2tFHuxwvmqE4e8n82ETq.jpg" group-title="Persian Movies (Kurdish-SUB)",Beyond The Wall (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4030.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7lbEmUoGL65zPzwMzqAKddph4cK.jpg" group-title="Persian Movies (Kurdish-SUB)",The Night Guardian
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4202.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/z5lpgQN4fA2cPYdnYKFTekwRWlA.jpg" group-title="Persian Movies (Kurdish-SUB)",Pariya (2024)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/4342.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4j0PNHkMr5ax3IA8tjtxcmPU3QT.jpg" group-title="Animation (Kurdish-SUB)",Encanto (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3000.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fqRKcVybzM2NXV9p9vvx337HMXy.jpg" group-title="Animation (Kurdish-SUB)",Felix and the Treasure of Morgäa
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3001.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nmD0vZk8jQg1Suhs0iv9cj0xdtZ.jpg" group-title="Animation (Kurdish-SUB)",Fireheart
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3002.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zP4CK9O70P8GDilfTkPm4lrmaks.jpg" group-title="Animation (Kurdish-SUB)",Happy Feet (2006)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3003.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ytimg.com/vi/nPsz2ggTAkk/maxresdefault.jpg" group-title="Animation (Kurdish-SUB)",Heart of a leo 2019
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3004.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zNXNRLH5wJprUG6B1olaBTNZOjy.jpg" group-title="Animation (Kurdish-SUB)",Back to the Outback
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3005.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gnSU2wUBq2gTkBEkxY8C1d1fXAQ.jpg" group-title="Animation (Kurdish-SUB)",Free Birds
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3006.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/6RvD2rs/download.jpg" group-title="Animation (Kurdish-SUB)",Strange World
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3007.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg" group-title="Animation (Kurdish-SUB)",The Super Mario Bros. Movie
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3008.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/muIaHotSaSUQr0KZCIJOYQEe7y2.jpg" group-title="Animation (Kurdish-SUB)",Tom and Jerry Cowboy Up!
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3009.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f18rGcLlawKjNC5KRh36S0mvRlY.jpg" group-title="AR: English Movies",Beast
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3049.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hA2ple9q4qnwxp3hKVNhroipsir.jpg" group-title="AR: English Movies",Mad Max: Fury Road
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3048.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vB8o2p4ETnrfiWEgVxHmHWP9yRl.jpg" group-title="AR: English Movies",Heart of Stone (2023)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3047.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iPTZGFmPs7HsXHYxiuxGolihjOH.jpg" group-title="AR: English Movies",Army of Thieves (2021)
+http://185.166.24.214:8080/movie/onlinetv/onlinetv/3046.mp4
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.im.ge/2023/01/10/soVCt1.iraqya.png" group-title="Iraq",العراقية الرياضية HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2603.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bf/Shahid.net_New_Logo.png" group-title="Iraq",shahid movies
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2607.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/KIDS/MAJID.png" group-title="Iraq",Al Majid Quran
+http://185.166.24.214:8080/live/onlinetv/onlinetv/2985.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/NEWS/ALJAZEERA.png" group-title="Iraq",Al jazeera
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3056.ts
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/CtVCf38/Asset-101-8x.png" group-title="Iraq",Al hadath
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3058.ts
+#EXTINF:-1 tvg-id="" tvg-logo="194.163.160.164/ARABI/SHARQYANEWS.png" group-title="Iraq",Sharqia news 
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3059.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/NEWS/BBCWORLDNEWS.png" group-title="Iraq",BBC world news
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3060.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/NEWS/CNN.png" group-title="Iraq",CNN
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3061.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://vod-logo.net/photos/2cf113ee64c8172da05d08a2da2caeb8.jpg" group-title="Iraq",Al Iraqia Sport HD
+http://185.166.24.214:8080/live/onlinetv/onlinetv/3137.ts
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Iraq",Netflix
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4370.ts
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Iraq",Box Office
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4371.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/ARABI/ALRABIAA.png" group-title="Iraq",AL Rabiaa TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4383.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/NEWS/ALHWRAIRAQ.png" group-title="Iraq",Al Hurra Iraq
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4384.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://www.vod-logo.net/photos/389551f365758c9a00667613e2080718.jpg" group-title="Iraq",Al Rafidain TV
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4385.ts
+#EXTINF:-1 tvg-id="" tvg-logo="http://194.163.160.164/SHAHID/SHAHID.SPORT.png" group-title="Iraq",Shahid Sport
+http://185.166.24.214:8080/live/onlinetv/onlinetv/4394.ts
